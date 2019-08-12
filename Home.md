@@ -1,6 +1,6 @@
 #Audioserve
 
-see [readme](README.md) for details.
+see [readme](../blob/master/README.md) for details.
 
 ##Testing
 
