@@ -8,6 +8,6 @@ see [readme](../blob/master/README.md) for details.
 
 Just started to use [BrowserStack](http://browserstack.com/) for client testing. 
 
-<img src="browserstack-logo.png"  width="150" align=""> 
+<a href="http://browserstack.com/"><img src="browserstack-logo.png"  width="150" align=""></a>
 
 
