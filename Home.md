@@ -1,9 +1,11 @@
-#Audioserve
+# Audioserve
 
 see [readme](../blob/master/README.md) for details.
 
-##Testing
+**Missing some documentation?** Add issue - maybe we can add more info here on wiki.
 
-Just stated to use [BrowserStack](http://browserstack.com/) for client testing.
+## Testing
+
+Just started to use [BrowserStack](http://browserstack.com/) for client testing.
 
 
