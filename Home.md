@@ -6,6 +6,8 @@ see [readme](../blob/master/README.md) for details.
 
 ## Testing
 
-Just started to use [BrowserStack](http://browserstack.com/) <img src="browserstack-logo.png"  width="150"> for client testing.
+Just started to use [BrowserStack](http://browserstack.com/)for client testing. 
+
+<img src="browserstack-logo.png"  width="150" align=""> 
 
 
